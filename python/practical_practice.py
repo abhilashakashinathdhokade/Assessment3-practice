@@ -1,0 +1,65 @@
+#py basics
+
+
+#1.data types
+
+a = 10                 # int
+b = 10.5               # float
+c = "Python"           # string
+d = True               # boolean
+e = [10, 20, 30]       # list
+f = (10, 20, 30)       # tuple
+g = {"name": "A", "age": 22}  # dictionary
+
+
+print(type(a))
+
+#2. Operators
+
+a = 10
+b = 3
+
+print(a + b)   # Addition
+print(a - b)   # Subtraction
+print(a * b)   # Multiplication
+print(a / b)   # Division
+print(a // b)  # Floor division
+print(a % b)   # Remainder
+print(a ** b)  # Power
+
+
+#3. Strings
+
+name="python"
+
+print(name.upper())
+print(name.lower())
+print(len(name))
+print(name[0])   #access 1st letter of string
+print(name[::-1])  #reverse string
+
+
+#4. List, tuple and dictionary
+
+#List – ordered and changeable.(mutable)
+
+numbers=[10,20,30]
+
+numbers.append(40)
+numbers.remove(20)
+print(numbers)
+
+
+#Tuple – ordered and cannot be changed after creation.
+numbers=(10,20,30)
+print(numbers[0])
+print(len(numbers))
+
+#Dictionary – stores key-value pairs.
+
+student={"name": "Abhi","marks":85}
+
+print(student["name"])
+
+student["marks"]=90
+print(student)
