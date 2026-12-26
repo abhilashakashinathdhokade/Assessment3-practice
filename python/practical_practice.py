@@ -111,4 +111,18 @@ while i<=5:
 # - continue: skips the current iteration.
 # - pass: does nothing; acts as a placeholder.
 
+# List comprehension
+
+square=[]
+for i in range(1,6):
+    square.append(i*i)
+print(square)   
+
+
+squares=[i*i for i in range(1,6)]
+print(squares)
+
+
+even=[i for i in range(1,11)if i%2==0]
+print(even)
 
