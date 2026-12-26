@@ -63,3 +63,18 @@ print(student["name"])
 
 student["marks"]=90
 print(student)
+
+# Lesson 2: Conditions and loops
+
+# 1. If, elif and else
+
+# Q Write a program to check whether a number is positive, negative or zero.
+
+n=int(input('enter a number'))
+
+if n > 0:
+    print("positive")
+elif n<0:
+    print("negative")
+else:
+    print("zero")        
