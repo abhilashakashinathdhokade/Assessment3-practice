@@ -68,7 +68,7 @@ print(student)
 
 # 1. If, elif and else
 
-# Q Write a program to check whether a number is positive, negative or zero.
+# Q 1 Write a program to check whether a number is positive, negative or zero.
 
 n=int(input('enter a number'))
 
@@ -78,3 +78,13 @@ elif n<0:
     print("negative")
 else:
     print("zero")        
+
+
+# 2. Even or odd  
+
+a=int(input("enter a number"))
+
+if a%2==0:
+    print("even")
+else:
+    print("odd")    
