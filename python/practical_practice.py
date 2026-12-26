@@ -64,27 +64,51 @@ print(student["name"])
 student["marks"]=90
 print(student)
 
-# Lesson 2: Conditions and loops
+# # Lesson 2: Conditions and loops
 
-# 1. If, elif and else
+# # 1. If, elif and else
 
-# Q 1 Write a program to check whether a number is positive, negative or zero.
+# # Q 1 Write a program to check whether a number is positive, negative or zero.
 
-n=int(input('enter a number'))
+# n=int(input('enter a number'))
 
-if n > 0:
-    print("positive")
-elif n<0:
-    print("negative")
-else:
-    print("zero")        
+# if n > 0:
+#     print("positive")
+# elif n<0:
+#     print("negative")
+# else:
+#     print("zero")        
 
 
-# 2. Even or odd  
+# # 2. Even or odd  
 
-a=int(input("enter a number"))
+# a=int(input("enter a number"))
 
-if a%2==0:
-    print("even")
-else:
-    print("odd")    
+# if a%2==0:
+#     print("even")
+# else:
+#     print("odd")    
+
+
+
+# 3. For loop
+# Used to repeat a block of code.
+#    ending value in range() is excluded.
+
+for i in range(1,6):
+    print(i)
+
+# 4. While loop
+
+i=1
+
+while i<=5:
+    print(i)
+    i=i+1
+
+# 5. Break, continue and pass
+# - break: stops the loop.
+# - continue: skips the current iteration.
+# - pass: does nothing; acts as a placeholder.
+
+
