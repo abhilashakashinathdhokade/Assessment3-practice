@@ -126,3 +126,23 @@ print(squares)
 even=[i for i in range(1,11)if i%2==0]
 print(even)
 
+
+#functions
+
+# Practice Case Study: Library Management System (20 marks)
+
+class Book:
+    def __init__(self,bid,bname,auther,price):
+        self.bid=bid
+        self.bname=bname
+        self.auther=auther
+        self.price=price
+
+    def display(self):
+        print("book id:",self.bid)
+        print("book name:",self.bname)
+        print("book auther:",self.auther)
+        print("book price:",self.price)
+
+b1=Book(101,"python","abhi",500)
+b1.display()
