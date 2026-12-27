@@ -144,5 +144,28 @@ class Book:
         print("book auther:",self.auther)
         print("book price:",self.price)
 
+def calculate_fine(days):
+       
+        if days>10:
+            fine=days*20
+        else:
+            fine=days*10 
+        return fine       
+
+
 b1=Book(101,"python","abhi",500)
 b1.display()
+try:
+    price=-500
+    if price<=0:
+        raise ValueError("cant be negative or zero")
+    b2=Book(102,"java","sharma",-500)
+    b2.display()
+except ValueError as e:
+    print(e)
+
+days=15
+fine=calculate_fine(days)
+print("total fine",fine)
+
+
